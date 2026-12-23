@@ -1,3 +1,4 @@
+
 package com.taskflow.entity;
 
 import jakarta.persistence.*;
@@ -24,7 +25,7 @@ public class Task {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private TaskStatus status = TaskStatus.PENDING;
+    private TaskStatus status = TaskStatus.TODO;
 
     private LocalDate dueDate;
 
@@ -43,7 +44,7 @@ public class Task {
         this.createdAt = LocalDateTime.now();
 
         if (this.status == null) {
-            this.status = TaskStatus.PENDING;
+            this.status = TaskStatus.TODO;
         }
     }
 

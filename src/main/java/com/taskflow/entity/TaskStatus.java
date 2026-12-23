@@ -1,7 +1,7 @@
 package com.taskflow.entity;
 
 public enum TaskStatus {
-    PENDING,
+    TODO,
     IN_PROGRESS,
     COMPLETED
 }
